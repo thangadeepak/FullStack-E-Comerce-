@@ -1,0 +1,159 @@
+.section {
+  padding: var(--spacing-24) var(--spacing-8);
+  background-color: var(--color-bg);
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--spacing-12);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--spacing-4);
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.viewAll {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+}
+
+.viewAll:hover {
+  color: var(--color-text-primary);
+}
+
+.grid {
+  display: flex;
+  gap: var(--spacing-6);
+}
+
+.largeCard {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  min-height: 600px;
+}
+
+.campaignImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.largeCard:hover .campaignImage {
+  transform: scale(1.03);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--spacing-8);
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+}
+
+.campaignTitle {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--spacing-4);
+}
+
+.campaignLink {
+  display: inline-block;
+  padding: var(--spacing-3) var(--spacing-6);
+  background-color: var(--color-text-primary);
+  color: var(--color-bg);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  transition: background var(--transition-fast);
+}
+
+.campaignLink:hover {
+  background-color: var(--color-accent);
+}
+
+.productsGrid {
+  flex: 1.5;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-6);
+}
+
+.productCard {
+  display: block;
+  text-decoration: none;
+}
+
+.imageContainer {
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  margin-bottom: var(--spacing-4);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.productCard:hover .image {
+  transform: scale(1.05);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+  margin-bottom: var(--spacing-1);
+}
+
+.productCard:hover .name {
+  color: var(--color-text-primary);
+}
+
+.price {
+  font-size: 0.875rem;
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    flex-direction: column;
+  }
+  .productsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

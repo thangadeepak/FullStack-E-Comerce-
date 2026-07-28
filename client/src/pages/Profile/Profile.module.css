@@ -1,0 +1,210 @@
+.profileContainer {
+  padding: calc(var(--spacing-24) + 60px) var(--spacing-8) var(--spacing-24);
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 80vh;
+}
+
+.layout {
+  display: flex;
+  gap: var(--spacing-16);
+  align-items: flex-start;
+}
+
+.sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+.sidebarTitle {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: var(--spacing-8);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.navLink {
+  padding: var(--spacing-3) 0;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  transition: color var(--transition-fast);
+  text-decoration: none;
+}
+
+.navLink:hover, .navLink.active {
+  color: var(--color-text-primary);
+}
+
+.navLink.active {
+  font-weight: 500;
+}
+
+.logoutBtn {
+  text-align: left;
+  padding: var(--spacing-3) 0;
+  color: var(--color-danger);
+  font-size: 0.875rem;
+  margin-top: var(--spacing-8);
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--spacing-8);
+}
+
+.card {
+  background: var(--color-surface);
+  padding: var(--spacing-8);
+  border: 1px solid var(--color-border);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.inputRow {
+  display: flex;
+  gap: var(--spacing-6);
+}
+
+.inputGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-secondary);
+}
+
+.input {
+  width: 100%;
+  padding: var(--spacing-4);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-text-primary);
+}
+
+.input[readonly] {
+  color: var(--color-text-muted);
+  background: rgba(255,255,255,0.02);
+}
+
+.saveBtn {
+  padding: var(--spacing-4);
+  background: var(--color-text-primary);
+  color: var(--color-bg);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.875rem;
+  font-weight: 500;
+  width: fit-content;
+  transition: background var(--transition-fast);
+}
+
+.saveBtn:hover {
+  background: var(--color-accent);
+}
+
+.ordersList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.orderCard {
+  background: var(--color-surface);
+  padding: var(--spacing-6);
+  border: 1px solid var(--color-border);
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.orderMeta {
+  display: flex;
+  gap: var(--spacing-4);
+  align-items: center;
+}
+
+.orderId {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.orderDate {
+  color: var(--color-text-secondary);
+  font-size: 0.75rem;
+}
+
+.orderStatus {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-success);
+}
+
+.orderDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.viewBtn {
+  text-decoration: underline;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-secondary);
+}
+
+.viewBtn:hover {
+  color: var(--color-text-primary);
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  .inputRow {
+    flex-direction: column;
+  }
+}

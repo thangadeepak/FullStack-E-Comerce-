@@ -1,0 +1,79 @@
+.adminContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+}
+
+.sidebar {
+  width: 260px;
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  padding: var(--spacing-6);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.logo h2 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-6) 0;
+  flex: 1;
+}
+
+.navLink {
+  padding: var(--spacing-3) var(--spacing-6);
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  transition: all var(--transition-fast);
+}
+
+.navLink:hover {
+  background-color: rgba(255,255,255,0.05);
+  color: var(--color-text-primary);
+}
+
+.navLinkBack {
+  margin-top: auto;
+  padding: var(--spacing-4) var(--spacing-6);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-top: 1px solid var(--color-border);
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 70px;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 var(--spacing-8);
+}
+
+.user {
+  font-size: 0.875rem;
+}
+
+.content {
+  padding: var(--spacing-8);
+  flex: 1;
+  overflow-y: auto;
+}
